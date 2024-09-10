@@ -1,0 +1,12 @@
+﻿node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+cache/
+artifacts/
+out/
+broadcast/
+typechain-types/
+coverage/
+.env
+.env*.local
